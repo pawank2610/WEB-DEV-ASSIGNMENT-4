@@ -1,5 +1,5 @@
 // ===============================
-//  QUIZ QUESTIONS ARRAY (20 Mixed Questions)
+//  QUIZ QUESTIONS ARRAY (10 Mixed Questions)
 // ===============================
 const quizQuestions = [
     // General Knowledge
@@ -54,3 +54,4 @@ function runQuiz() {
 
     alert("Quiz Completed! 🎯\nYour Score: " + score + " / " + quizQuestions.length);
 }
+
